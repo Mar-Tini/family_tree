@@ -1,0 +1,52 @@
+{
+  "founders": [
+    "Notre histoire familiale commence avec **{husband}** et **{wife}**, posant les premières pierres de notre lignée.",
+    "Tout a commencé avec **{husband}** et **{wife}**, qui ont uni leurs vies et fondé notre famille.",
+    "Les fondateurs **{husband}** et **{wife}** ont marqué le début d'une longue lignée pleine de valeurs et d'amour.",
+    "C'est avec **{husband}** et **{wife}** que notre famille prend racine et commence son voyage à travers les générations.",
+    "L'aventure familiale débute avec **{husband}** et **{wife}**, dont l'union a jeté les bases de notre arbre généalogique."
+  ],
+  "marriages": [
+    "Le destin unit **{spouse1}** et **{spouse2}**, créant une nouvelle branche de notre arbre familial.",
+    "L'union de **{spouse1}** et **{spouse2}** célèbre la continuité et l'expansion de notre famille.",
+    "Grâce à leur mariage, **{spouse1}** et **{spouse2}** rapprochent deux branches familiales et enrichissent notre héritage.",
+    "L'amour lie **{spouse1}** et **{spouse2}**, et leur union devient un pilier de notre lignée.",
+    "**{spouse1}** et **{spouse2}** s'unissent, renforçant les liens familiaux et posant les bases de la prochaine génération.",
+    "À travers leur mariage, **{spouse1}** et **{spouse2}** insufflent la vie à une nouvelle branche de notre famille."
+  ],
+  "children": [
+    "De l'union de **{parents}** naît **{child}**, portant fièrement le nom familial vers l'avenir.",
+    "Les enfants de **{parents}**, dont **{child}**, représentent l'espoir et la continuité de notre lignée.",
+    "**{child}**, issu(e) de **{parents}**, rejoint la troisième génération avec amour et promesse.",
+    "L'arrivée de **{child}**, fils/fille de **{parents}**, apporte joie et lumière dans notre famille.",
+    "Chaque enfant comme **{child}**, descendant de **{parents}**, contribue à l'expansion et à la vitalité de notre arbre."
+  ],
+  "singles": [
+    "**{member}**, grandit dans cette famille aimante et choisit sa propre voie dans la vie.",
+    "**{member}** poursuit son chemin seul(e), mais reste une partie importante de notre histoire familiale.",
+    "**{member}** forge son destin tout en restant connecté(e) à sa famille.",
+    "Indépendant(e) et courageux(se), **{member}** explore le monde tout en restant ancré(e) dans ses racines familiales.",
+    "Même célibataire, **{member}** est au cœur de la famille et influence notre récit familial."
+  ],
+  "epilogue": [
+    "Aujourd'hui, notre famille compte **{totalMembers} membres** répartis sur **{generations} générations**.",
+    "Chaque membre, avec ses rêves et ses accomplissements, enrichit le tissu de notre histoire familiale.",
+    "Notre arbre généalogique est le témoignage vivant d'un héritage précieux transmis de génération en génération.",
+    "De la première génération à la dernière, chaque membre participe à l'histoire vivante de notre famille.",
+    "Les liens familiaux traversent le temps, et notre arbre généalogique demeure un symbole de continuité et d'amour."
+  ],
+  "descriptions": [
+    "Une famille unie par l'amour et les traditions.",
+    "Un héritage transmis de génération en génération.",
+    "Des vies qui se croisent et se complètent pour former un arbre familial riche et vivant.",
+    "Chaque membre apporte sa couleur unique au grand tableau de notre histoire familiale.",
+    "Un récit où les ancêtres inspirent les générations futures."
+  ],
+  "events": [
+    "Un mariage qui change le cours de l'histoire familiale.",
+    "La naissance d'un enfant qui apporte espoir et joie.",
+    "Des voyages et aventures qui relient les membres de la famille.",
+    "Des célébrations qui renforcent les liens intergénérationnels.",
+    "Des décisions courageuses qui façonnent l'avenir de la famille."
+  ]
+}

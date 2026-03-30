@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+
+
+@layer base {
+  :root {
+    /* Base colors with family-warm palette */
+    --background: 45 20% 98%;
+    --foreground: 210 15% 15%;
+
+    /* Card system with warm tones */
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 15%;
+
+    /* Primary family blue */
+    --primary: 205 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 205 85% 70%;
+
+    /* Secondary nature green */
+    --secondary: 140 40% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted warm grays */
+    --muted: 45 10% 94%;
+    --muted-foreground: 210 10% 45%;
+
+    /* Accent warm gold */
+    --accent: 35 80% 70%;
+    --accent-foreground: 210 15% 15%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 45 15% 88%;
+    --input: 45 15% 88%;
+    --ring: 205 85% 55%;
+
+    --radius: 0.75rem;
+
+    /* Family tree specific colors */
+    --tree-connection: 205 50% 70%;
+    --tree-male: 210 85% 65%;
+    --tree-female: 320 65% 70%;
+    --tree-generation-1: 45 60% 85%;
+    --tree-generation-2: 140 30% 85%;
+    --tree-generation-3: 205 30% 90%;
+
+    /* Gradients for beautiful effects */
+    --gradient-family: linear-gradient(135deg, hsl(205 85% 55%), hsl(140 40% 60%));
+    --gradient-warm: linear-gradient(180deg, hsl(45 20% 98%), hsl(45 10% 94%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(45 10% 96%));
+
+    /* Shadows for depth */
+    --shadow-card: 0 4px 20px hsl(205 85% 55% / 0.1);
+    --shadow-hover: 0 8px 30px hsl(205 85% 55% / 0.15);
+    --shadow-glow: 0 0 40px hsl(205 85% 70% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    /* Sidebar colors */
+    --sidebar-background: 45 20% 98%;
+    --sidebar-foreground: 210 15% 25%;
+    --sidebar-primary: 205 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 10% 94%;
+    --sidebar-accent-foreground: 210 15% 15%;
+    --sidebar-border: 45 15% 88%;
+    --sidebar-ring: 205 85% 55%;
+  }
+
+  .dark {
+    --background: 210 25% 8%;
+    --foreground: 45 20% 95%;
+
+    --card: 210 25% 10%;
+    --card-foreground: 45 20% 95%;
+
+    --popover: 210 25% 10%;
+    --popover-foreground: 45 20% 95%;
+
+    --primary: 205 85% 65%;
+    --primary-foreground: 210 25% 8%;
+    --primary-glow: 205 85% 75%;
+
+    --secondary: 140 30% 45%;
+    --secondary-foreground: 45 20% 95%;
+
+    --muted: 210 20% 15%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 35 70% 60%;
+    --accent-foreground: 210 25% 8%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 45 20% 95%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 20%;
+    --ring: 205 85% 65%;
+
+    /* Dark mode family tree colors */
+    --tree-connection: 205 60% 65%;
+    --tree-male: 210 75% 60%;
+    --tree-female: 320 55% 65%;
+    --tree-generation-1: 45 40% 25%;
+    --tree-generation-2: 140 25% 25%;
+    --tree-generation-3: 205 25% 25%;
+
+    /* Dark gradients */
+    --gradient-family: linear-gradient(135deg, hsl(205 85% 65%), hsl(140 30% 45%));
+    --gradient-warm: linear-gradient(180deg, hsl(210 25% 8%), hsl(210 20% 15%));
+    --gradient-card: linear-gradient(145deg, hsl(210 25% 10%), hsl(210 20% 12%));
+
+    /* Dark shadows */
+    --shadow-card: 0 4px 20px hsl(210 25% 5% / 0.4);
+    --shadow-hover: 0 8px 30px hsl(205 85% 65% / 0.2);
+    --shadow-glow: 0 0 40px hsl(205 85% 75% / 0.15);
+
+    /* Dark sidebar */
+    --sidebar-background: 210 25% 8%;
+    --sidebar-foreground: 45 20% 85%;
+    --sidebar-primary: 205 85% 65%;
+    --sidebar-primary-foreground: 210 25% 8%;
+    --sidebar-accent: 210 20% 15%;
+    --sidebar-accent-foreground: 45 20% 95%;
+    --sidebar-border: 210 20% 20%;
+    --sidebar-ring: 205 85% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Family tree specific styles */
+  .family-card {
+    @apply bg-card border border-border rounded-xl p-4 shadow-[var(--shadow-card)] 
+           transition-[var(--transition-smooth)] hover:shadow-[var(--shadow-hover)];
+  }
+
+  .connection-line {
+    @apply stroke-[hsl(var(--tree-connection))] stroke-2 fill-none;
+  }
+
+  .tree-male {
+    @apply bg-[hsl(var(--tree-male))] text-white;
+  }
+
+  .tree-female {
+    @apply bg-[hsl(var(--tree-female))] text-white;
+  }
+
+  .generation-1 {
+    @apply bg-[hsl(var(--tree-generation-1))];
+  }
+
+  .generation-2 {
+    @apply bg-[hsl(var(--tree-generation-2))];
+  }
+
+  .generation-3 {
+    @apply bg-[hsl(var(--tree-generation-3))];
+  }
+}
