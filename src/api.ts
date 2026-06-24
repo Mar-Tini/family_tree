@@ -1,6 +1,6 @@
 import { FamilyTree, FamilyMember, Marriage, ParentChild } from './types/family';
 
-const BASE_URL = '/api'; // ton FastAPI
+const BASE_URL = 'https://family-tree-api-3pbs.onrender.com'; 
 
 export const getTrees = async (): Promise<FamilyTree[]> => {
   const res = await fetch(`${BASE_URL}/trees/`);
